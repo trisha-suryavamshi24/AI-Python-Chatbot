@@ -54,31 +54,6 @@ The application provides an easy-to-use interface where users can select or sear
 19. File Handling
 20. Modules
 
-## How to Run the Project Locally
-
-**Step 1:** Clone the repository.
-
-```bash
-git clone YOUR_GITHUB_REPOSITORY_LINK
-```
-
-**Step 2:** Navigate to the project folder.
-
-```bash
-cd AI_Python_Chatbot
-```
-
-**Step 3:** Install the required libraries.
-
-```bash
-pip install -r requirements.txt
-```
-
-**Step 4:** Run the Streamlit application.
-
-```bash
-streamlit run app.py
-```
 
 ## Project Structure
 
