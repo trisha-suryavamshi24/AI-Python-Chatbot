@@ -1,0 +1,155 @@
+
+/* Main website */
+.stApp {
+    background-color: #f5f7fb;
+    color: #1e293b;
+    font-family: Arial, sans-serif;
+}
+
+/* Main content */
+.block-container {
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+    max-width: 1100px;
+}
+
+/* Sidebar */
+section[data-testid="stSidebar"] {
+    background-color: #14243a;
+}
+
+section[data-testid="stSidebar"] * {
+    color: #edf2f7 !important;
+}
+
+.side-title {
+    color: #ffffff;
+    font-size: 22px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.side-subtitle {
+    color: #a9b8cb !important;
+    font-size: 13px;
+}
+
+/* Hero section */
+.hero {
+    background: linear-gradient(120deg, #14243a, #263f60);
+    padding: 45px 40px;
+    border-radius: 16px;
+    margin-bottom: 35px;
+}
+
+.eyebrow {
+    color: #8fb8e8;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.hero h1 {
+    color: white;
+    font-size: 38px;
+    margin: 15px 0;
+}
+
+.hero-text {
+    color: #d2ddeb;
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+/* Section headings */
+.section-heading {
+    color: #182c46;
+    font-size: 23px;
+    font-weight: 700;
+    margin-top: 25px;
+    margin-bottom: 18px;
+}
+
+/* Answer card */
+.answer-card {
+    background-color: white;
+    border: 1px solid #dce4ef;
+    border-left: 5px solid #376ca5;
+    padding: 28px;
+    border-radius: 12px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.answer-card h2 {
+    color: #193653;
+    font-size: 27px;
+    margin: 10px 0;
+}
+
+.definition {
+    color: #46566b;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+/* Input fields */
+div[data-baseweb="select"] > div,
+div[data-testid="stTextInput"] input {
+    border-radius: 8px;
+    border-color: #cbd5e1;
+    background-color: white;
+}
+
+/* Buttons */
+.stButton > button {
+    background-color: #245b91;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 12px;
+    font-weight: 600;
+}
+
+.stButton > button:hover {
+    background-color: #173e67;
+    color: white;
+}
+
+/* Code block */
+.stCode {
+    border: 1px solid #dce4ef;
+    border-radius: 10px;
+}
+
+/* Footer */
+.footer {
+    text-align: center;
+    padding: 25px 10px;
+    color: #64748b;
+}
+
+.footer p {
+    font-weight: bold;
+    letter-spacing: 2px;
+    font-size: 12px;
+}
+
+.footer span {
+    font-size: 13px;
+}
+
+/* Mobile responsive */
+@media (max-width: 600px) {
+    .hero {
+        padding: 28px 20px;
+    }
+
+    .hero h1 {
+        font-size: 27px;
+    }
+
+    .hero-text {
+        font-size: 14px;
+    }
+}
